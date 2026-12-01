@@ -14,7 +14,15 @@ Handling:
 
 National Bureau of Statistics (NBS), Nigeria — monthly CPI / inflation publications.
 
-**Attribution and licence:** confirm the NBS attribution and licence requirements before reuse or redistribution, and record the source links and required citation here.
+**Source catalogue:** [NBS Microdata catalogue entry 154](http://microdata.nigerianstat.gov.ng/index.php/catalog/154).
+
+**Monthly reports:** [NBS E-Library](https://nigerianstat.gov.ng/elibrary/) (filter for "CPI and Inflation Report").
+
+**Attribution and licence:** credit the National Bureau of Statistics (NBS), Nigeria, when reusing the data, and check the NBS terms before redistribution.
+
+The 2024-base back series and latest rates come from `raw/CPI 2026/cpi_1New_October2026.xlsx`; the 2019-2023 old-base rates come from the year-end workbooks described in `../notes/dataset_inspection.md`.
+
+The rebased CPI uses 2024 = 100 as the price reference period, 2023 weights and 13 COICOP 2018 divisions. Index levels are therefore kept within their original base.
 
 ## Derived data
 
